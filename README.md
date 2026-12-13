@@ -29,11 +29,11 @@ Site de portfólio profissional desenvolvido para apresentar meus projetos, stac
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/allisonloanrr/SEU-REPOSITORIO.git](https://github.com/allisonloanrr/SEU-REPOSITORIO.git)
+   git clone [https://github.com/allisonloanrr/Portf-lio-e-Landing-Page-Institucional.git](https://github.com/allisonloanrr/Portf-lio-e-Landing-Page-Institucional.git)
    ```
 2. Acesse a pasta do projeto:
    ```bash
-   cd SEU-REPOSITORIO
+   cd Portf-lio-e-Landing-Page-Institucional
    ```
 3. Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão **Live Server** no VS Code.
 
